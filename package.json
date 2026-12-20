@@ -1,10 +1,10 @@
 {
   "name": "restaurantordermanagementsystem",
   "version": "1.0.0",
-  "private": "true",
+  "private": true,
   "workspaces": [
     "apps/web/front",
-    "apps/*",
+    "apps/api/back",
     "packages/*"
   ],
   "description": "",
@@ -12,11 +12,19 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev:web": "npm run dev -w web",
-    "dev:api": "npm run start:dev -w api",
+    "dev:api": "npm run dev -w back",
     "build": "npm run build --workspaces --if-present"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "overrides": {
+    "effect": "4.2.0",
+    "@effect/platform-bun": "4.2.0",
+    "@effect/platform-node": "4.2.0",
+    "@effect/platform-node-shared": "4.2.0",
+    "@effect/vitest": "4.2.0",
+    "@vitejs/devtools": "0.7.6"
+  }
 }
