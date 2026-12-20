@@ -1,0 +1,26 @@
+body{
+    background-image: url("../../public/pisotacomadeira.png");
+    background-size: contain;
+    background-color: burlywood;
+}
+
+.salao {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 24px;
+    justify-content: center;
+}
+
+/* a última mesa, quando fica sozinha na fila, vai para o meio */
+.salao > .table:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+}
+
+.table {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
